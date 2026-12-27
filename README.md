@@ -11,6 +11,14 @@ Windows PC, and the other way round. Dismiss it on one, it's gone on both.
 - **No account.** Scan a QR, done.
 - **Mute apps** you don't want to share, and copy login codes with one tap.
 
+## Download
+
+- **Android 8+:** [dupe.apk](https://github.com/alchemist4real/dupe/raw/main/download/dupe.apk)
+- **Windows:** [dupe-setup.exe](https://github.com/alchemist4real/dupe/raw/main/download/dupe-setup.exe)
+
+Early build. The Windows app hasn't been tested on a real PC yet. If either gets
+blocked, see [Install warnings](#install-warnings).
+
 ## How it fits together
 
 | Path | What it is |
