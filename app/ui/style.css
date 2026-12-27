@@ -83,7 +83,7 @@ main { grid-row: 3; overflow-y: auto; overscroll-behavior: contain; scrollbar-wi
 .n h2 { font: 800 19px/1.12 Anybody, sans-serif; font-stretch: 88%; letter-spacing: -.01em; margin-top: 8px; overflow-wrap: anywhere; }
 .n p { margin-top: 5px; overflow-wrap: anywhere; user-select: text; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 .n:first-child { background: var(--hot); color: #fff; border-top-color: var(--hot); padding-block: 20px 24px; }
-.n:first-child h2 { font-size: clamp(30px, 10vw, 44px); line-height: .98; font-stretch: 100%; margin-top: 14px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.n:first-child h2 { font-size: clamp(30px, 10vw, 44px); line-height: 1.02; font-stretch: 100%; margin-top: 14px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 .n:first-child p { font-size: 18px; margin-top: 10px; -webkit-line-clamp: 8; }
 .n:nth-child(2) h2 { font-size: 26px; }
 .x { position: absolute; top: 6px; right: 8px; width: 44px; height: 44px; display: grid; place-items: center; }
@@ -98,7 +98,7 @@ main { grid-row: 3; overflow-y: auto; overscroll-behavior: contain; scrollbar-wi
 
 /* anything that isn't the feed */
 .page { padding: 10px var(--edge) 28px; display: flex; flex-direction: column; gap: 18px; flex: 1; }
-.big { font: 800 clamp(34px, 11.5vw, 50px)/.94 Anybody, sans-serif; font-stretch: 80%; letter-spacing: -.025em; text-wrap: balance; }
+.big { font: 800 clamp(34px, 11.5vw, 50px)/1.06 Anybody, sans-serif; font-stretch: 80%; letter-spacing: -.025em; text-wrap: balance; }
 .page > p, .row p { max-width: 36ch; }
 .btn { background: var(--ink); color: var(--pink); font: 700 18px/1 Anybody, sans-serif; padding: 18px 20px; text-align: left; min-height: 54px; transition: background-color .15s, color .15s; }
 .btn:hover { background: var(--hot); color: #fff; }
@@ -109,7 +109,7 @@ main { grid-row: 3; overflow-y: auto; overscroll-behavior: contain; scrollbar-wi
 .bottom { margin-top: auto; }
 
 .qr { background: var(--pale); padding: 18px; }
-.qr svg { display: block; width: 100%; max-height: 36vh; fill: var(--ink); }
+.qr svg { display: block; width: 100%; max-height: 27vh; fill: var(--ink); }
 .key { font-weight: 600; overflow-wrap: anywhere; user-select: all; font-variant-numeric: tabular-nums; }
 form { display: grid; gap: 10px; }
 label.field { font-weight: 600; display: grid; gap: 6px; }

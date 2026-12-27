@@ -129,6 +129,7 @@ object Core {
     val intent = when (what) {
       "listen" -> Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)
       "battery" -> Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, pkg)
+      "info" -> Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, pkg)
       else -> Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, ctx.packageName)
     }
     try {

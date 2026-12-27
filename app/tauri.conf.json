@@ -28,6 +28,9 @@
     "targets": ["nsis"],
     "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
     "publisher": "dupe",
+    "copyright": "dupe",
+    "category": "Utility",
+    "longDescription": "Shows your phone's notifications on your PC and your PC's on your phone. End-to-end encrypted.",
     "shortDescription": "one phone. one pc. same notifs.",
     "windows": { "nsis": { "installMode": "currentUser" } },
     "android": { "minSdkVersion": 26 }

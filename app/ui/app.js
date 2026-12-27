@@ -26,6 +26,7 @@ let env; // { mobile, listen, post, battery, autostart }
 let tab = "feed";
 let joining = null; // null | "type" | "show"
 let error = "";
+let hint = false;
 let top;
 
 const btn = (label, onclick, cls = "") => h("button", { class: `btn ${cls}`, type: "button", onclick }, label);
@@ -112,8 +113,16 @@ function feed() {
   const need = missing();
   if (need) {
     const [title, why, what] = need;
+    // Android locks this switch for apps that didn't come from a store.
+    if (what === "listen" && hint) {
+      return h("section", { class: "page" }, h("h2", { class: "big" }, "greyed out? android's just careful"),
+        h("p", {}, "open app info, tap the three dots in the corner, pick \"allow restricted settings\". then come back and switch dupe on."),
+        h("div", { class: "stack bottom" }, btn("open app info", () => invoke("ask", { what: "info" })),
+          btn("ok, done that", () => { hint = false; invoke("ask", { what: "listen" }); draw(true); }, "alt")));
+    }
     return h("section", { class: "page" }, h("h2", { class: "big" }, title), h("p", {}, why),
       h("div", { class: "stack bottom" }, btn("open settings", () => invoke("ask", { what })),
+        what === "listen" && env.mobile && btn("it's greyed out", () => { hint = true; draw(true); }, "alt"),
         what !== "listen" && btn("skip", () => { env[what] = true; draw(); }, "alt")));
   }
   if (!s.peers.length) {

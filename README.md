@@ -79,3 +79,16 @@ that ships in the app.
 
 Fonts: [Anybody](https://github.com/Etcetera-Type-Co/Anybody) and
 [Familjen Grotesk](https://github.com/Familjen/Familjen-Grotesk), both OFL.
+
+## Install warnings
+
+dupe reads notifications and isn't in a store, so both systems are suspicious of
+it. The app asks for as little as it can (no SMS, accessibility, contacts or
+storage), and the APK is signed. The rest is about reputation, which code can't fix:
+
+- **Android, by cable:** `adb install dupe.apk` skips the unverified-developer check.
+- **Android, for good:** register `lol.dupe.app` and its signing key in the Android
+  Developer Console. A limited distribution account is free and covers 20 devices.
+- **Windows, your own PC:** right-click the downloaded exe → Properties → Unblock.
+- **Windows, for good:** ship it through the Microsoft Store as MSIX, which Microsoft
+  signs. A bought certificate still warns until enough people have downloaded the file.
