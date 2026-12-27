@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.dupe_app" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pink</item>
+        <item name="android:forceDarkAllowed" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="29">false</item>
+        <item name="android:windowSplashScreenBackground" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="31">@color/pink</item>
+    </style>
+</resources>

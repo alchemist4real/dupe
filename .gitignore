@@ -1,0 +1,9 @@
+target/
+node_modules/
+dist/
+.env
+.vercel/
+*.jks
+*.keystore
+keystore.properties
+app/gen/schemas/

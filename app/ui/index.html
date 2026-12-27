@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ff9bd2">
+<title>dupe</title>
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar" data-tauri-drag-region hidden>
+  <button id="min" aria-label="Minimize"><svg viewBox="0 0 12 12"><path d="M1 6h10"/></svg></button>
+  <button id="close" aria-label="Close to tray"><svg viewBox="0 0 12 12"><path d="M1.5 1.5l9 9m0-9l-9 9"/></svg></button>
+</div>
+
+<header data-tauri-drag-region>
+  <h1 id="word" aria-label="dupe" data-tauri-drag-region><span>dupe</span></h1>
+  <p id="status" role="status"></p>
+</header>
+
+<main id="main"></main>
+
+<nav id="tabs" hidden>
+  <button data-tab="feed">feed</button>
+  <button data-tab="apps">apps</button>
+  <button data-tab="setup">setup</button>
+</nav>
+
+<div id="scanner" hidden>
+  <p>aim at the code</p>
+  <div class="frame"></div>
+  <button class="btn" id="stop">never mind</button>
+</div>
+
+<p id="toast" role="status" hidden></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff9bd2">
+<title>private</title>
+<style>
+@font-face { font-family: Anybody; src: url(/fonts/anybody.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100svh; display: grid; align-content: space-between; gap: 40px; padding: clamp(20px, 4vw, 56px); background: #ff9bd2; color: #2b0308; font: 800 18px/1.3 Anybody, sans-serif; }
+h1 { font: 900 clamp(64px, 17vw, 260px)/.82 Anybody, sans-serif; font-stretch: 60%; letter-spacing: -.04em; color: #e3001b; }
+form { display: grid; gap: 10px; width: min(100%, 420px); }
+label { display: grid; gap: 8px; }
+input, button { font: inherit; border: 0; border-radius: 0; padding: 20px; color: #2b0308; background: #ffe3f3; width: 100%; }
+button { background: #2b0308; color: #ff9bd2; text-align: left; cursor: pointer; }
+button:hover { background: #e3001b; color: #fff; }
+:focus-visible { outline: 3px solid #2b0308; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<h1>what's the word?</h1>
+<form method="post" action="/enter">
+  <label>passphrase<input type="password" name="pass" autocomplete="current-password" required autofocus aria-describedby="msg"></label>
+  <p id="msg" role="alert"><!--msg--></p>
+  <button>let me in</button>
+</form>
+</body>
+</html>
