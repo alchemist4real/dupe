@@ -88,7 +88,7 @@ storage), and the APK is signed. The rest is about reputation, which code can't 
 
 - **Android, by cable:** `adb install dupe.apk` skips the unverified-developer check.
 - **Android, for good:** register `lol.dupe.app` and its signing key in the Android
-  Developer Console. A limited distribution account is free and covers 20 devices.
+  Developer Console. A limited distribution account is free and covers 50 devices.
 - **Windows, your own PC:** right-click the downloaded exe → Properties → Unblock.
 - **Windows, for good:** ship it through the Microsoft Store as MSIX, which Microsoft
   signs. A bought certificate still warns until enough people have downloaded the file.
